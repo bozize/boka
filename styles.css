@@ -430,9 +430,12 @@ button { font: inherit; }
   overflow: hidden;
 }
 
-.project-card.no-photo { border-top: 4px solid var(--orange); }
+.project-card.no-photo { border-top: 0; }
 
-.project-card.no-photo .project-meta { min-height: 190px; }
+.project-card.no-photo .project-meta {
+  min-height: 190px;
+  background: linear-gradient(145deg, rgba(255,255,255,0.42), rgba(244,228,212,0.28));
+}
 
 .project-card.no-photo .meta-row { padding-top: 10px; border-top: 1px solid rgba(26,26,26,0.06); }
 
